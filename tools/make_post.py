@@ -8,7 +8,7 @@ spec.json = {
 Writes OUTDIR/html/ig-N.html, tt-N.html. Then run: node tools/shot.js OUTDIR N
 Brand: navy #1B2338, cream #F1EFE6, olive #739543, lime #C9D45C/#D6DE6E. Fonts Sora (headings), Manrope (body), IBM Plex Mono (labels).
 """
-import json,sys,os,html
+import re, json,sys,os,html
 spec=json.load(open(sys.argv[1])); out=sys.argv[2]; os.makedirs(out+'/html',exist_ok=True)
 LOGO='<div style="width:76px;height:76px;border-radius:14px;background:#D6DE6E;display:flex;align-items:center;justify-content:center;font-family:Sora;font-weight:700;font-size:52px;line-height:1;color:#A8432F;padding-bottom:10px;box-sizing:border-box">p</div>'
 T={'navy':dict(bg='#1B2338',fg='#F4F2EA',mute='#AEB6C9',body='#D3D7E2',rule='#39425C',acc='#C9D45C',chipbg='#C9D45C',chipfg='#1B2338'),
@@ -36,5 +36,6 @@ fonts=os.path.abspath(os.path.dirname(__file__)+'/fonts.css')
 head=f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file://{fonts}"><style>body{{margin:0}}</style></head><body>'
 for i,b in enumerate(S,1):
   open(f'{out}/html/ig-{i}.html','w').write(head+b+'</body></html>')
-  open(f'{out}/html/tt-{i}.html','w').write(head+f'<div style="width:1080px;height:1920px;background:#1B2338;display:flex;align-items:center;justify-content:center">{b}</div></body></html>')
+  bg=re.search(r'background:(#[0-9A-Fa-f]{6})',b).group(1)  # TikTok bands match the slide's own colour
+  open(f'{out}/html/tt-{i}.html','w').write(head+f'<div style="width:1080px;height:1920px;background:{bg};display:flex;align-items:center;justify-content:center">{b}</div></body></html>')
 print(N)
