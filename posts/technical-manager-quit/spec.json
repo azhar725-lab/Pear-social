@@ -1,0 +1,9 @@
+{
+ "cover": {"theme":"olive","label":"MANUFACTURERS / BRCGS","title":"Your technical manager just quit. <A>Audit's in 6 weeks.</A>","sub":"Don't panic. Here's where to start so audit day doesn't fall apart.","size":92},
+ "steps": [
+  {"theme":"cream","label":"STEP 01","num":"01","title":"Find the <A>paper trail</A> first","body":"Get hold of the HACCP plan, the internal audit schedule and last year's audit report. Then check who has the logins and where the records actually live.","chips":["HACCP plan","Audit report","Logins"]},
+  {"theme":"navy","label":"STEP 02","num":"02","title":"Close out <A>last year's</A> non-conformities","body":"The auditor will check that last time's issues were fixed and stayed fixed. Make sure every corrective action has evidence behind it.","chips":["Corrective actions","Evidence"]},
+  {"theme":"cream","label":"STEP 03","num":"03","title":"Keep internal audits <A>on schedule</A>","body":"BRCGS expects internal audits on at least four separate dates across the year. A gap since the manager left is easy to spot, so get the next one done.","chips":["Internal audits","4 dates a year"]}
+ ],
+ "cta": {"label":"LOST YOUR TECHNICAL LEAD?","title":"Interim technical cover <D>until you hire.</D>","body":"We step in as your technical lead, keep the system running and get you ready for audit day."}
+}
