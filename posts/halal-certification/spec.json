@@ -1,0 +1,9 @@
+{
+ "cover": {"theme":"navy","label":"PRODUCERS & MANUFACTURERS / HALAL","title":"Getting halal certified? <A>Here's what they'll ask for.</A>","sub":"Certifiers differ on the detail, but these three come up every time.","size":92},
+ "steps": [
+  {"theme":"cream","label":"STEP 01","num":"01","title":"Proof for <A>every ingredient</A>","body":"Expect to show halal certificates or specs for each raw material, not just the main ones. Gelatine, emulsifiers, enzymes and flavourings are where hidden animal or alcohol sources tend to turn up.","chips":["Supplier certs","Specs","Additives"]},
+  {"theme":"navy","label":"STEP 02","num":"02","title":"Clear <A>segregation</A> from non-halal","body":"If anything non-halal is on site, they'll want to see how it's kept apart in storage, production and cleaning. Some certifiers won't accept shared lines at all, so ask early.","chips":["Storage","Shared lines","Cleaning"]},
+  {"theme":"cream","label":"STEP 03","num":"03","title":"Records that <A>join up</A>","body":"They'll pick a product and follow it back to certified suppliers. Keep goods-in, batch and cleaning records tidy, and name who on site is responsible for halal.","chips":["Traceability","Batch records","Named lead"]}
+ ],
+ "cta": {"label":"GOING FOR HALAL?","title":"Get audit-ready <D>before you apply.</D>","body":"Our Halal Certification Prep checks your ingredients, segregation and paperwork so the certifier's visit goes smoothly."}
+}
