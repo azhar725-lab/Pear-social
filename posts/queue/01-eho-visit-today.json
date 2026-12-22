@@ -1,0 +1,41 @@
+{
+ "series": "EHO Files",
+ "cover": {
+  "image": "assets/covers/01-takeaway-kitchen-night.jpg",
+  "title": "Would your kitchen pass an <A>EHO visit</A> today?",
+  "sub": "Three things they check that most kitchens miss."
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "thermometer",
+   "title": "When did you last <A>check your probe?</A>",
+   "body": "Iced water should read −1 to 1°C. Boiling water 99 to 101°C. Write it down."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "fridge",
+   "title": "Is everything in the <A>fridge dated?</A>",
+   "body": "Anything you've made or opened needs a label and a use-by."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "clipboard",
+   "title": "Does your cleaning schedule <A>match reality?</A>",
+   "body": "If it says daily, the officer expects to see it done daily."
+  }
+ ],
+ "cta": {
+  "save": "Save this for your next inspection",
+  "title": "Find the gaps <D>before the EHO does.</D>",
+  "body": "Mock EHO inspection, £395. Birmingham and the West Midlands."
+ },
+ "post_date": "2026-12-24",
+ "slug": "eho-visit-today",
+ "audience": "Takeaways & restaurants",
+ "ig_caption": "Most kitchens we walk into are clean. Where they slip is the stuff the EHO checks without saying much: the probe, the fridge labels, and a cleaning schedule that says daily when it's really weekly.\n\nSave this and run through it before your next visit. Want a proper dry run? We do mock inspections across Birmingham and the West Midlands.\n\n#foodhygiene #ehoinspection #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Would your kitchen pass an EHO visit today? Save this and check these three. #foodhygiene #ehoinspection #takeawayowner #foodsafety #birmingham"
+}

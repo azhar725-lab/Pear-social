@@ -1,0 +1,41 @@
+{
+ "series": "Real Results",
+ "cover": {
+  "image": "assets/covers/12-empty-kitchen-morning.jpg",
+  "title": "From no rating <A>to a 4.</A>",
+  "sub": "How a Washwood Heath takeaway got there after a change of owner."
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "warning",
+   "title": "The <A>starting point.</A>",
+   "body": "New owner, no paperwork, and the council held back the rating until a re-inspection."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "clipboard",
+   "title": "What <A>we did.</A>",
+   "body": "A mock inspection, a full written report, a cleaning schedule and an allergen matrix."
+  },
+  {
+   "theme": "cream",
+   "num": "4",
+   "icon": "tick",
+   "title": "The <A>result.</A>",
+   "body": "Re-inspected and rated 4. Thanks to the team at WTF for putting the work in."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you've just taken over",
+  "title": "Taken over a takeaway? <D>Start here.</D>",
+  "body": "Mock EHO inspection, £395. Birmingham and the West Midlands."
+ },
+ "post_date": "2027-01-01",
+ "slug": "wtf-no-rating-to-4",
+ "audience": "Takeaways (case study, WTF named with permission)",
+ "ig_caption": "New owner, no paperwork and a rating the council held back. By December the team at WTF in Washwood Heath had been re-inspected and rated 4. They put the work in, we showed them where to start.\n\nJust taken over a takeaway? Save this and drop us a message.\n\n#foodhygienerating #takeawayowner #washwoodheath #foodsafety #birmingham",
+ "tt_caption": "From no rating to a 4. How one Birmingham takeaway did it. #foodhygienerating #takeawayowner #foodsafety #birmingham #realresults"
+}

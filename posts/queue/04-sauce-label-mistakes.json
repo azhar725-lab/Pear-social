@@ -1,0 +1,42 @@
+{
+ "series": "Launch Ready",
+ "cover": {
+  "image": "assets/covers/10-small-producer-chilli-sauce.jpg",
+  "title": "Selling your sauce? <A>3 label mistakes</A> that get it pulled.",
+  "sub": "Check these before you print a single label.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "allergen",
+   "title": "Allergens <A>that don't stand out.</A>",
+   "body": "They must be emphasised in the ingredients list, in bold for example."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "label",
+   "title": "Name an ingredient, <A>give its %.</A>",
+   "body": "Call it mango chilli sauce and the label needs to say how much mango."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "calendar",
+   "title": "A date with <A>nothing behind it.</A>",
+   "body": "Your best before or use by needs testing or evidence, not a guess."
+  }
+ ],
+ "cta": {
+  "save": "Save this before you print",
+  "title": "Get your label <D>checked first.</D>",
+  "body": "Product and Label Desk Review, £495. Remote, anywhere in the UK."
+ },
+ "post_date": "2026-12-30",
+ "slug": "sauce-label-mistakes",
+ "audience": "Small producers",
+ "ig_caption": "Getting your sauce onto a shop shelf or your website is exciting. Getting it pulled because the label's wrong isn't, and these are the three mistakes we see most.\n\nSave this before you print. Want the label checked first? Our Product and Label Desk Review is remote and covers the whole UK.\n\n#foodlabelling #smallfoodbusiness #foodstartup #foodsafety #birmingham",
+ "tt_caption": "Selling your sauce? Check these 3 label mistakes before you print. #foodlabelling #smallfoodbusiness #foodstartup #saucebrand #birmingham"
+}

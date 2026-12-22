@@ -1,0 +1,42 @@
+{
+ "series": "EHO Files",
+ "cover": {
+  "image": "assets/covers/05-ingredient-tubs-allergens.jpg",
+  "title": "Could your staff name the <A>allergens</A> in your best‑seller?",
+  "sub": "The EHO will ask whoever's on shift, not just you.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "14",
+   "icon": "allergen",
+   "title": "Every allergen, <A>every dish.</A>",
+   "body": "Your allergen matrix has to cover all 14, dish by dish, written down."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "label",
+   "title": "One supplier swap <A>can change it.</A>",
+   "body": "New brand of sauce or bread? Check the label and update the matrix that day."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "search",
+   "title": "Staff answer <A>without guessing.</A>",
+   "body": "Whoever's on shift should know where the matrix is and how to read it."
+  }
+ ],
+ "cta": {
+  "save": "Save this for your next inspection",
+  "title": "Get your allergen matrix <D>done properly.</D>",
+  "body": "Built dish by dish, from £275. Remote or on site."
+ },
+ "post_date": "2026-12-26",
+ "slug": "staff-allergens",
+ "audience": "Takeaways & restaurants",
+ "ig_caption": "Ask the owner and they'll usually know. Ask whoever's on the fryer on a Friday night and it's a different story. The EHO knows that, which is why they ask the staff.\n\nSave this for your next team briefing. Need your allergen matrix built or checked? Drop us a message.\n\n#allergens #natashaslaw #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Could your staff name the allergens in your best-seller? Be honest. #allergens #foodsafety #takeawayowner #restaurantowner #birmingham"
+}

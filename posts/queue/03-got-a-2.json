@@ -1,0 +1,41 @@
+{
+ "series": "Rating Rescue",
+ "cover": {
+  "image": "assets/covers/09-takeaway-shop-front-dusk.jpg",
+  "title": "Got a 2? <A>Don't book the re‑visit yet.</A>",
+  "sub": "Pay for it too early and you could end up with the same score."
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "chart",
+   "title": "Read your <A>three scores.</A>",
+   "body": "Food handling, the building and how you manage food safety. Find which one cost you."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "clipboard",
+   "title": "Build the <A>records first.</A>",
+   "body": "The officer wants weeks of real checks, not a folder filled in the night before."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "calendar",
+   "title": "Then ask for <A>the re‑visit.</A>",
+   "body": "In England a re-rating visit has a fee, so make one count."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you've had a low rating",
+  "title": "Turn a 2 into <D>a 4 or 5.</D>",
+  "body": "Rating Recovery from £950. Birmingham and the West Midlands."
+ },
+ "post_date": "2026-12-28",
+ "slug": "got-a-2",
+ "audience": "Takeaways & restaurants",
+ "ig_caption": "A 2 hurts, especially when it's on Just Eat for everyone to see. The temptation is to book the re-visit straight away. Do it before the gaps are fixed and you can pay for the visit and end up with the same score.\n\nSave this if you've had a low rating, and message us if you want help turning it round.\n\n#foodhygienerating #ehoinspection #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Got a 2? Don't book the re-visit until you've done this. #foodhygienerating #ehoinspection #takeawayowner #foodsafety #birmingham"
+}
