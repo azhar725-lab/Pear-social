@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-27",
+ "slug": "natashas-law",
+ "audience": "Cafes, takeaways and sandwich shops",
+ "series": "Allergen Check",
+ "cover": {
+  "image": "assets/covers/08-commercial-fridge-containers.jpg",
+  "title": "Make and wrap food <A>to sell on site?</A>",
+  "sub": "Then Natasha's Law applies to you.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "label",
+   "title": "It needs <A>a full label.</A>",
+   "body": "Food packed on site before it's ordered needs a name and full ingredients list."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "allergen",
+   "title": "Allergens <A>emphasised.</A>",
+   "body": "Any of the 14 must stand out in the ingredients list."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "search",
+   "title": "Check every <A>recipe change.</A>",
+   "body": "Swap a supplier or tweak a recipe and the label may need to change too."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you prepack food",
+  "title": "Labels and allergens, <D>sorted properly.</D>",
+  "body": "Allergen & Natasha's Law Review, from £495."
+ },
+ "ig_caption": "Grab-and-go sandwiches, salads and pots made in the morning and sold over the counter all count as prepacked for direct sale. They need a full label, allergens included.\n\nSave this if you prepack anything, and message us if you want your labels checked.\n\n#natashaslaw #allergens #cafeowner #foodsafety #birmingham",
+ "tt_caption": "Make and wrap food before it's ordered? Natasha's Law applies to you. #natashaslaw #allergens #cafeowner #foodsafety #birmingham"
+}

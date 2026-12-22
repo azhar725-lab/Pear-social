@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-31",
+ "slug": "london-allergen-matrix",
+ "audience": "Restaurants (case study)",
+ "series": "Real Results",
+ "cover": {
+  "image": "assets/covers/05-ingredient-tubs-allergens.jpg",
+  "title": "13 dishes. 14 allergens. <A>Done remotely.</A>",
+  "sub": "An allergen matrix for a London restaurant, no site visit.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "clipboard",
+   "title": "They <A>sent the recipes.</A>",
+   "body": "Every dish, with the ingredients and labels behind it."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "allergen",
+   "title": "We built <A>the matrix.</A>",
+   "body": "All 14 allergens checked against all 13 dishes, one by one."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "tick",
+   "title": "Ready to <A>use from day one.</A>",
+   "body": "A clear matrix the team could use to answer customers properly."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you need a matrix",
+  "title": "Need an allergen matrix? <D>We can do it remotely.</D>",
+  "body": "Allergen & Natasha's Law Review, from £495."
+ },
+ "ig_caption": "You don't need us on site to get your allergen matrix right. For this London restaurant, everything was done remotely from their recipes and ingredient labels.\n\nSave this, and message us if your matrix needs building or updating.\n\n#allergens #allergenmatrix #restaurantowner #foodsafety #natashaslaw",
+ "tt_caption": "13 dishes, 14 allergens, done remotely. #allergens #allergenmatrix #restaurantowner #foodsafety #natashaslaw"
+}

@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-25",
+ "slug": "wedding-venues",
+ "audience": "Wedding venues & banqueting",
+ "series": "Venues & Events",
+ "cover": {
+  "image": "assets/covers/06-restaurant-pass.jpg",
+  "title": "Running a wedding venue? <A>Your caterers are your risk too.</A>",
+  "sub": "A food complaint at a wedding is hard to come back from.",
+  "size": 90
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "clipboard",
+   "title": "Check your <A>caterers' paperwork.</A>",
+   "body": "Registration, food safety plan, allergen information and insurance."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "allergen",
+   "title": "Allergens <A>for every guest.</A>",
+   "body": "Dietary needs collected early and passed to whoever's cooking."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "thermometer",
+   "title": "Food held at <A>the right temperature.</A>",
+   "body": "Buffets and long services need hot and cold food kept under control."
+  }
+ ],
+ "cta": {
+  "save": "Save this for your next event",
+  "title": "Food safety for <D>venues and banqueting.</D>",
+  "body": "Systems and caterer checks. Message us for a quote."
+ },
+ "ig_caption": "When something goes wrong with the food at a wedding, the venue's name is the one people remember, even if an outside caterer cooked it.\n\nSave this for your events team, and message us if you'd like your systems checked.\n\n#weddingvenue #banqueting #eventcatering #foodsafety #westmidlands",
+ "tt_caption": "Wedding venue owners: your caterers are your risk too. #weddingvenue #banqueting #eventcatering #foodsafety #westmidlands"
+}

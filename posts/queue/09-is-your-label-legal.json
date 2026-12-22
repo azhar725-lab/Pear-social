@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-09",
+ "slug": "is-your-label-legal",
+ "audience": "Small producers",
+ "series": "Launch Ready",
+ "cover": {
+  "image": "assets/covers/10-small-producer-chilli-sauce.jpg",
+  "title": "Is your label <A>breaking the law?</A>",
+  "sub": "What every pre-packed food label needs.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "label",
+   "title": "The name and <A>every ingredient.</A>",
+   "body": "A clear product name, and ingredients listed in order of weight."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "allergen",
+   "title": "Allergens <A>that stand out.</A>",
+   "body": "Any of the 14 must be emphasised in the list, in bold for example."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "calendar",
+   "title": "A date and <A>who you are.</A>",
+   "body": "A use by or best before, plus your business name and address."
+  }
+ ],
+ "cta": {
+  "save": "Save this before you print",
+  "title": "Get your label <D>checked first.</D>",
+  "body": "Food Labelling Review, from £500. Remote, anywhere in the UK."
+ },
+ "ig_caption": "A wrong label can mean a recall, a reprint or a call from trading standards. Most of the mistakes we find are easy to fix before the print run, not after.\n\nSave this, and message us if you want a second pair of eyes on yours.\n\n#foodlabelling #smallfoodbusiness #foodstartup #foodsafety #ukfoodbusiness",
+ "tt_caption": "Is your food label breaking the law? Check these before you print. #foodlabelling #smallfoodbusiness #foodstartup #foodsafety #ukfoodbusiness"
+}

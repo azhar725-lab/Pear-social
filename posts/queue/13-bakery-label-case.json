@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-17",
+ "slug": "bakery-label-case",
+ "audience": "Small producers (case study)",
+ "series": "Real Results",
+ "cover": {
+  "image": "assets/covers/05-ingredient-tubs-allergens.jpg",
+  "title": "8 products. <A>2 allergens nobody declared.</A>",
+  "sub": "A label review for a local bakery.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "search",
+   "title": "What <A>we found.</A>",
+   "body": "Two allergens missing from the labels across eight products."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "label",
+   "title": "What <A>we did.</A>",
+   "body": "Checked every recipe and spec, then rewrote the labels ready to print."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "tick",
+   "title": "The <A>result.</A>",
+   "body": "Compliant labels and print-ready wording for all eight products."
+  }
+ ],
+ "cta": {
+  "save": "Save this before your next print run",
+  "title": "Is your label <D>missing something?</D>",
+  "body": "Food Labelling Review, from £500."
+ },
+ "ig_caption": "Nobody sets out to leave an allergen off a label. It usually happens when a recipe or supplier changes and the label doesn't. That's exactly what we found at a local bakery.\n\nSave this, and message us before your next print run.\n\n#foodlabelling #allergens #bakerybusiness #foodsafety #birmingham",
+ "tt_caption": "8 products, 2 allergens missing from the labels. Here's what we did. #foodlabelling #allergens #bakerybusiness #foodsafety #birmingham"
+}

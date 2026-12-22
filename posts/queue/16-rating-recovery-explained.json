@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-23",
+ "slug": "rating-recovery-explained",
+ "audience": "Takeaways & restaurants",
+ "series": "Rating Rescue",
+ "cover": {
+  "image": "assets/covers/08-commercial-fridge-containers.jpg",
+  "title": "Rated 0 to 2? <A>Here's how we turn it round.</A>",
+  "sub": "What Rating Recovery actually involves.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "search",
+   "title": "A full <A>gap analysis.</A>",
+   "body": "We go through the officer's report and your kitchen to find every gap."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "clipboard",
+   "title": "Paperwork <A>that stands up.</A>",
+   "body": "A HACCP plan that fits, plus the records the officer will want to see."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "tick",
+   "title": "Training and <A>a follow-up visit.</A>",
+   "body": "Your team can answer questions, and you're ready before the re-inspection."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you've had a low rating",
+  "title": "Rating Recovery, <D>from £1,250.</D>",
+  "body": "For 0 to 2 rated businesses facing a re-visit."
+ },
+ "ig_caption": "A low rating feels like the end of the world when it's on every app. It isn't, but it does need fixing properly before the re-visit, not patching up.\n\nSave this, and message us if you're facing a re-inspection.\n\n#foodhygienerating #ehoinspection #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Rated 0 to 2? Here's how we turn it round. #foodhygienerating #ehoinspection #takeawayowner #foodsafety #birmingham"
+}

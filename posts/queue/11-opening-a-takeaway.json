@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-13",
+ "slug": "opening-a-takeaway",
+ "audience": "New food businesses",
+ "series": "Opening Soon",
+ "cover": {
+  "image": "assets/covers/12-empty-kitchen-morning.jpg",
+  "title": "Opening a takeaway <A>this year?</A>",
+  "sub": "Sort these before your first customer.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "calendar",
+   "title": "Register <A>28 days before.</A>",
+   "body": "Register with your council at least 28 days before you open. It's free."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "clipboard",
+   "title": "A plan that <A>fits your kitchen.</A>",
+   "body": "Your food safety plan has to match your menu and how you work."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "allergen",
+   "title": "Allergens <A>from day one.</A>",
+   "body": "An allergen matrix for every dish, ready before you serve anyone."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you're opening soon",
+  "title": "Open with <D>everything in place.</D>",
+  "body": "New Food Business Setup, £895. Registration, HACCP, allergen matrix and a pre-opening check."
+ },
+ "ig_caption": "Opening day is busy enough without the council's paperwork on top. Get these three sorted early and your first inspection becomes a lot less scary.\n\nSave this if you're opening this year, and message us if you'd like it all set up for you.\n\n#newfoodbusiness #foodhygiene #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Opening a takeaway this year? Sort these first. #newfoodbusiness #foodhygiene #takeawayowner #foodsafety #birmingham"
+}

@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-15",
+ "slug": "free-eho-checklist",
+ "audience": "Takeaways & restaurants",
+ "series": "EHO Files",
+ "cover": {
+  "image": "assets/covers/04-clipboard-walk-in-fridge.jpg",
+  "title": "The checklist we use <A>before every inspection.</A>",
+  "sub": "It's free. Link in bio.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "handwash",
+   "title": "Hand wash basin <A>clear and stocked.</A>",
+   "body": "Hot water, soap and paper towels, and nothing else in it."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "fridge",
+   "title": "Fridges at <A>8°C or below.</A>",
+   "body": "Checked and written down, not guessed."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "clipboard",
+   "title": "Records <A>filled in on the day.</A>",
+   "body": "Opening and closing checks done when they happen, not all at once."
+  }
+ ],
+ "cta": {
+  "save": "Save this and grab the full list",
+  "title": "Get the free <D>EHO checklist.</D>",
+  "body": "Download it at pearconsultancy.com. Link in bio."
+ },
+ "ig_caption": "This is the same checklist we run through before a mock inspection. Three of the checks are on these slides, and the full list is free on our website.\n\nSave this and grab the checklist from the link in our bio.\n\n#ehoinspection #foodhygiene #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Free EHO checklist. Here are three of the checks, full list in our bio. #ehoinspection #foodhygiene #takeawayowner #foodsafety #birmingham"
+}

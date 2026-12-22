@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-21",
+ "slug": "haccp-fits-your-kitchen",
+ "audience": "Takeaways & restaurants",
+ "series": "EHO Files",
+ "cover": {
+  "image": "assets/covers/02-chicken-probe-thermometer.jpg",
+  "title": "Does your HACCP plan <A>match your kitchen?</A>",
+  "sub": "A downloaded template won't fool an EHO.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "search",
+   "title": "It has to be <A>your menu.</A>",
+   "body": "Your dishes, your equipment and how your team actually works."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "thermometer",
+   "title": "Checks <A>your team can do.</A>",
+   "body": "Like probing cooked food and writing the result down."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "calendar",
+   "title": "Update it <A>when things change.</A>",
+   "body": "New dish, new supplier or new equipment means the plan needs a look."
+  }
+ ],
+ "cta": {
+  "save": "Save this and check your plan",
+  "title": "A plan built <D>around your kitchen.</D>",
+  "body": "HACCP Plan Writing, from £750."
+ },
+ "ig_caption": "Plenty of kitchens have a HACCP plan sitting in a folder that has nothing to do with how they actually cook. Officers spot that quickly.\n\nSave this and compare it with your plan. Message us if it needs a rewrite.\n\n#haccp #foodhygiene #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Does your HACCP plan actually match your kitchen? #haccp #foodhygiene #takeawayowner #foodsafety #birmingham"
+}

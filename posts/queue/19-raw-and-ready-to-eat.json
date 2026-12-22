@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-29",
+ "slug": "raw-and-ready-to-eat",
+ "audience": "Takeaways & restaurants",
+ "series": "EHO Files",
+ "cover": {
+  "image": "assets/covers/07-colour-coded-chopping-boards.jpg",
+  "title": "Raw and ready to eat: <A>really kept apart?</A>",
+  "sub": "Cross-contamination is high on every EHO's list.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "tick",
+   "title": "Separate <A>boards and knives.</A>",
+   "body": "Colour coding makes it obvious which kit is for raw meat."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "fridge",
+   "title": "Raw meat <A>at the bottom.</A>",
+   "body": "Stored below ready-to-eat food so nothing can drip onto it."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "handwash",
+   "title": "Wash hands <A>after raw meat.</A>",
+   "body": "Every time, before touching anything ready to eat."
+  }
+ ],
+ "cta": {
+  "save": "Save this for your team",
+  "title": "Spot the risks <D>before the EHO does.</D>",
+  "body": "Mock EHO Inspection, £395."
+ },
+ "ig_caption": "Keeping raw meat away from ready-to-eat food is basic, but it's also where busy kitchens slip, especially on a packed Friday night.\n\nSave this for your team and stick it up by the prep area.\n\n#crosscontamination #foodhygiene #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Raw and ready to eat: are they really kept apart in your kitchen? #crosscontamination #foodhygiene #takeawayowner #foodsafety #birmingham"
+}

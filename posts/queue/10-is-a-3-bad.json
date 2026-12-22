@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-11",
+ "slug": "is-a-3-bad",
+ "audience": "Takeaways & restaurants",
+ "series": "Rating Rescue",
+ "cover": {
+  "image": "assets/covers/06-restaurant-pass.jpg",
+  "title": "Got a 3? <A>Here's what customers see.</A>",
+  "sub": "Generally satisfactory sounds fine. On an app it can look average.",
+  "size": 94
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "chart",
+   "title": "A 3 means <A>generally satisfactory.</A>",
+   "body": "You're meeting the law, but there were things to improve."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "search",
+   "title": "Customers <A>do compare.</A>",
+   "body": "On delivery apps your rating sits next to the place down the road."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "tick",
+   "title": "The gap to a 5 <A>can be small.</A>",
+   "body": "Often it's records and management rather than the kitchen itself."
+  }
+ ],
+ "cta": {
+  "save": "Save this if you're on a 3",
+  "title": "Find out what's <D>holding you back.</D>",
+  "body": "Mock EHO Inspection, £395. Birmingham and the West Midlands."
+ },
+ "ig_caption": "A 3 isn't a bad rating. It means you're broadly doing things right. The trouble is customers scroll past it when the next place has a 5.\n\nSave this if you're on a 3, and message us if you want to know what's between you and a 5.\n\n#foodhygienerating #restaurantowner #takeawayowner #foodsafety #birmingham",
+ "tt_caption": "Got a 3 hygiene rating? Here's what customers actually see. #foodhygienerating #restaurantowner #takeawayowner #foodsafety #birmingham"
+}
