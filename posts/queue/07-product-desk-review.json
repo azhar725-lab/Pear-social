@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-05",
+ "slug": "product-desk-review",
+ "audience": "Small producers (desk reviews)",
+ "series": "Launch Ready",
+ "cover": {
+  "image": "assets/covers/04-clipboard-walk-in-fridge.jpg",
+  "title": "Not sure what your product needs? <A>Start with a desk review.</A>",
+  "sub": "Remote, written, and no site visit needed.",
+  "size": 92
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "clipboard",
+   "title": "You send <A>what you've got.</A>",
+   "body": "Your recipe, how you make it and any documents you already have."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "search",
+   "title": "We check <A>what it needs.</A>",
+   "body": "Legal requirements, labelling, allergens, shelf life and testing."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "tick",
+   "title": "You get <A>a clear plan.</A>",
+   "body": "Written recommendations and your next steps. Advice and a plan, not lab testing."
+  }
+ ],
+ "cta": {
+  "save": "Save this for when you're ready",
+  "title": "Product Desk Review. <D>£495, fully remote.</D>",
+  "body": "Product and Label Desk Review also available. Anywhere in the UK."
+ },
+ "ig_caption": "Before you spend on testing, packaging or a big print run, it's worth knowing what your product actually needs. That's what a desk review is for. You send us your recipe and process, and we send back a written plan.\n\nSave this, and message us about your product when you're ready.\n\n#foodstartup #foodlabelling #smallfoodbusiness #foodsafety #ukfoodbusiness",
+ "tt_caption": "Not sure what your food product needs? Start here. Product Desk Review, £495, remote. #foodstartup #foodlabelling #smallfoodbusiness #foodsafety #ukfoodbusiness"
+}

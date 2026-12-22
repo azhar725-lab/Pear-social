@@ -1,0 +1,42 @@
+{
+ "post_date": "2027-01-03",
+ "slug": "launch-your-recipe",
+ "audience": "Small producers (new product launch)",
+ "series": "Launch Ready",
+ "cover": {
+  "image": "assets/covers/11-food-packaging-line.jpg",
+  "title": "Got a recipe people love? <A>Here's what selling it takes.</A>",
+  "sub": "Three things to sort before your first sale.",
+  "size": 92
+ },
+ "steps": [
+  {
+   "theme": "cream",
+   "num": "01",
+   "icon": "clipboard",
+   "title": "Register <A>with your council.</A>",
+   "body": "It's free, and you need to do it at least 28 days before you start trading."
+  },
+  {
+   "theme": "navy",
+   "num": "02",
+   "icon": "label",
+   "title": "Get the <A>label right.</A>",
+   "body": "Name, ingredients, allergens in bold, a date mark and your business address."
+  },
+  {
+   "theme": "cream",
+   "num": "03",
+   "icon": "calendar",
+   "title": "Prove your <A>shelf life.</A>",
+   "body": "The date on the pack needs evidence behind it, not a guess."
+  }
+ ],
+ "cta": {
+  "save": "Save this before you launch",
+  "title": "Launching a product? <D>We'll get you shelf ready.</D>",
+  "body": "New product launch support, from recipe to first sale. Message us for a quote."
+ },
+ "ig_caption": "Lots of great food businesses start with one recipe friends keep asking for. Turning it into something you can legally sell is where people get stuck, usually on registration, labels and shelf life.\n\nSave this if you're thinking about launching, and message us when you're ready to talk it through.\n\n#foodstartup #newproductlaunch #smallfoodbusiness #foodsafety #birmingham",
+ "tt_caption": "Got a recipe people love? Here's what you need before you sell it. #foodstartup #newproductlaunch #smallfoodbusiness #foodsafety #birmingham"
+}
