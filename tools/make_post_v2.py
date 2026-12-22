@@ -6,6 +6,7 @@ spec.json = {
  "cover": {"image": "assets/covers/kitchen-night.jpg",   path relative to the repo root
            "title": "Would your kitchen pass an <A>EHO visit</A> today?",   5-9 words, accent in <A>
            "sub": "Three things they check in the first ten minutes."},     one short line
+ "tone": optional "navy" | "olive" | "rust" (otherwise set by series: Launch Ready olive, Real Results rust, the rest navy)
  "steps": [ {"theme": "cream|navy", "num": "01" or "82%", "icon": "thermometer",
              "title": "When did you last <A>check your probe?</A>",          5-8 words
              "body": "One short line, 20 words max."}, ...],                 2 to 4 steps
@@ -49,6 +50,10 @@ def acc(s, a, d=NAVY):
 LOGO = f'<div style="width:72px;height:72px;border-radius:14px;background:#D6DE6E;display:flex;align-items:center;justify-content:center;font-family:Sora;font-weight:700;font-size:50px;line-height:1;color:{RUST};padding-bottom:9px;box-sizing:border-box;flex:none">p</div>'
 N = len(spec['steps']) + 2
 SERIES = spec.get('series', 'PEAR CONSULTANCY').upper()
+# Cover shade by series: navy for kitchen/EHO topics, olive for producer/label topics, rust for results.
+TONES = {'navy': ('27,35,56', NAVY, '#E3E6EE'), 'olive': ('46,64,24', '#2E4018', '#E8EDD9'), 'rust': ('92,32,22', '#5C2016', '#F1E1DC')}
+SERIES_TONE = {'LAUNCH READY': 'olive', 'PRODUCER FILES': 'olive', 'LABEL CHECK': 'olive', 'REAL RESULTS': 'rust'}
+TONE = spec.get('tone') or SERIES_TONE.get(SERIES, 'navy')
 
 def frame(tt):
     # (height, pad top, pad right, pad bottom, pad left, scale)
@@ -67,12 +72,13 @@ def page(tt, bg, inner, extra_style=''):
 def cover(tt):
     c = spec['cover']; H, pt, pr, pb, pl, k = frame(tt)
     img = os.path.join(ROOT, c['image'])
-    bg = (f'linear-gradient(180deg,rgba(27,35,56,.72) 0%,rgba(27,35,56,.12) 22%,rgba(27,35,56,.18) 42%,rgba(27,35,56,.88) 66%,rgba(27,35,56,.98) 100%),' +
-          (f"url('file://{img}') center bottom/auto 122% no-repeat, {NAVY}" if tt else f"url('file://{img}') center 40%/cover no-repeat, {NAVY}"))
+    rgb, solid, subcol = TONES[TONE]
+    bg = (f'linear-gradient(180deg,rgba({rgb},.72) 0%,rgba({rgb},.12) 22%,rgba({rgb},.18) 42%,rgba({rgb},.88) 66%,rgba({rgb},.98) 100%),' +
+          (f"url('file://{img}') center bottom/auto 122% no-repeat, {solid}" if tt else f"url('file://{img}') center 40%/cover no-repeat, {solid}"))
     inner = (topbar('#fff', '#C8CEDB', 1, LIME, NAVY) +
              '<div style="flex-grow:1"></div>' +
              acc(f'<h1 style="margin:0 0 {int(28*k)}px;font-family:Sora;font-weight:600;font-size:{int(c.get("size",100)*k)}px;line-height:1.02;letter-spacing:-.03em;color:#fff">{c["title"]}</h1>', LIME) +
-             f'<p style="margin:0 0 {int(40*k)}px;font-size:{int(38*k)}px;line-height:1.35;color:#E3E6EE">{c["sub"]}</p>' +
+             f'<p style="margin:0 0 {int(40*k)}px;font-size:{int(38*k)}px;line-height:1.35;color:{subcol}">{c["sub"]}</p>' +
              f'<div style="font-family:\'IBM Plex Mono\';font-size:{int(24*k)}px;letter-spacing:.14em;color:{LIME}">SWIPE THROUGH →</div>')
     return page(tt, bg, inner)
 

@@ -1,14 +1,15 @@
 """Pear Instagram story (1080x1920).
-Usage: python3 tools/make_story.py OUT.jpg IMAGE "PILL" "Title with <A>accent</A>" "Sub line" "CTA"
+Usage: python3 tools/make_story.py OUT.jpg IMAGE "PILL" "Title with <A>accent</A>" "Sub line" "CTA" [navy|olive|rust]
 IMAGE is a path relative to the repo root (a cover photo or a rendered slide)."""
 import sys, os, subprocess
 out, img, pill, title, sub, cta = sys.argv[1:7]
+rgb = {"navy":"27,35,56","olive":"46,64,24","rust":"92,32,22"}[sys.argv[7] if len(sys.argv) > 7 else "navy"]
 ROOT = os.path.abspath(os.path.dirname(__file__) + '/..')
 title = title.replace('<A>', '<span>').replace('</A>', '</span>')
 html = f"""<html><head><link rel="stylesheet" href="file://{ROOT}/tools/fonts.css"><style>
 body{{margin:0}}
 .s{{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
-background:linear-gradient(180deg,rgba(27,35,56,.55) 0%,rgba(27,35,56,.15) 25%,rgba(27,35,56,.35) 45%,rgba(27,35,56,.92) 65%,rgba(27,35,56,.98) 100%),url('file://{ROOT}/{img}') center/cover}}
+background:linear-gradient(180deg,rgba({rgb},.55) 0%,rgba({rgb},.15) 25%,rgba({rgb},.35) 45%,rgba({rgb},.92) 65%,rgba({rgb},.98) 100%),url('file://{ROOT}/{img}') center/cover}}
 .logo{{position:absolute;top:240px;left:90px;width:84px;height:84px;border-radius:20px;background:#C9D45C;color:#A8432F;font:800 60px Sora;display:flex;align-items:center;justify-content:center}}
 .brand{{position:absolute;top:268px;left:196px;font:500 26px 'IBM Plex Mono';letter-spacing:4px;color:#F1EFE6}}
 .box{{position:absolute;left:90px;right:90px;bottom:160px}}
