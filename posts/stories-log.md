@@ -2,3 +2,4 @@
 
 date | type | detail
 2026-12-22 | checklist | posts/stories/eho-checklist/story.jpg
+2026-12-24 | new post | posts/eho-visit-today/story.jpg
