@@ -8,3 +8,4 @@
 | 2026-12-20 | Your technical manager just quit 6 weeks before your BRCGS audit | Manufacturers (interim technical cover) | olive | posts/technical-manager-quit |
 | 2026-12-22 | Getting halal certified: what the certifier will actually ask for | Producers and manufacturers (halal prep) | navy | posts/halal-certification |
 | 2026-12-24 | Would your kitchen pass an EHO visit today? | Takeaways & restaurants | navy | posts/eho-visit-today |
+| 2026-12-26 | Could your staff name the allergens in your best-seller? | Takeaways & restaurants | navy | posts/staff-allergens |
