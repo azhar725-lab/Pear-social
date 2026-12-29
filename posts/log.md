@@ -10,3 +10,4 @@
 | 2026-12-24 | Would your kitchen pass an EHO visit today? | Takeaways & restaurants | navy | posts/eho-visit-today |
 | 2026-12-26 | Could your staff name the allergens in your best-seller? | Takeaways & restaurants | navy | posts/staff-allergens |
 | 2026-12-28 | Got a 2? Don't book the re‑visit yet. | Takeaways & restaurants | navy | posts/got-a-2 |
+| 2026-12-30 | Selling your sauce? 3 label mistakes that get it pulled. | Small producers | olive | posts/sauce-label-mistakes |
