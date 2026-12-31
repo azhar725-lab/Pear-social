@@ -6,4 +6,4 @@ date | type | detail
 2026-12-26 | new post | posts/staff-allergens/story.jpg
 2026-12-28 | new post | posts/got-a-2/story.jpg
 2026-12-30 | new post | posts/sauce-label-mistakes/story.jpg
-2026-12-31 | new year | posts/stories/new-year-2027/story-v3.jpg
+2026-12-31 | new year | posts/stories/new-year-2027/story-v4.jpg
